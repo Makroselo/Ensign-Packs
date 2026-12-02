@@ -3,7 +3,7 @@
     "id": "cyclops",
     "name": "Cyclops (Varsayılan)",
     "version": "1.0.0",
-    "description": "Subnautica Cyclops köprü üstü yapay zeka ses paketi.",
+    "description": "Subnautica Cyclops ses paketi.",
     "zipUrl": "https://raw.githubusercontent.com/Makroselo/Ensign-Packs/main/cyclops.zip",
     "sizeBytes": 1500000,
     "defaultMappings": {
